@@ -1,3 +1,3 @@
 Welcome to the python-demo wiki!
 
-[WebSite](https://www.python.org/)
+[官网](https://www.python.org/)
